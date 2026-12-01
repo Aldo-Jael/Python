@@ -1,0 +1,1 @@
+print("Generador de marcas de tacos")
